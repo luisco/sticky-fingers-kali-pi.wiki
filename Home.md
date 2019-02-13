@@ -23,6 +23,11 @@ Reboot
 
 resize2fs /dev/mmcblk0p2
 
+## Install Virutal Keyboard
+
+apt-get install florence
+
+
 ## Update Kernel
 
 Stable repository

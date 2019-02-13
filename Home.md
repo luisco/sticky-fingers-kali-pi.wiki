@@ -26,6 +26,7 @@ resize2fs /dev/mmcblk0p2
 ## Update Kernel
 
 Stable repository
+
 echo "deb http://http.re4son-kernel.com/re4son/ kali-pi main" > /etc/apt/sources.list.d/re4son.list
 wget -O - https://re4son-kernel.com/keys/http/archive-key.asc | apt-key add -
 apt update
